@@ -1,0 +1,15 @@
+desktop.ini
+.DS_Store
+Thumbs.db
+
+*.log
+*.tmp
+*.temp
+
+*.smcl
+*.stpr
+*.stswp
+*.bak
+
+data raw/
+literature/
